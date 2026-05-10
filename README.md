@@ -7,7 +7,7 @@ Analysis of customer behavior, retention and lifetime value for an e-commerce co
 
 ### 1 - Lifetime Value
 
-[Query](.\2_ltv_analysis.sql)
+[Query](https://github.com/Felipe-Novais/Contoso-100k-Analysis/blob/main/2_ltv_analysis.sql)
 
 <img src="images/customer_ltv.png" width="90%">
 
@@ -19,7 +19,7 @@ Analysis of customer behavior, retention and lifetime value for an e-commerce co
 
 ### 2 - Customer Revenue
 
-[Query](.\3_cohort_revenue.sql)
+[Query](https://github.com/Felipe-Novais/Contoso-100k-Analysis/blob/main/3_cohort_revenue.sql)
 
 <img src="images/customer_revenue.png" width="100%">
 
@@ -31,7 +31,7 @@ Analysis of customer behavior, retention and lifetime value for an e-commerce co
 
 ### 3 - Customer Retention
 
-[Query](.\4_retention_analysis.sql)
+[Query](https://github.com/Felipe-Novais/Contoso-100k-Analysis/blob/main/4_retention_analysis.sql)
 
 <img src="images/customer_retention.png" width="100%">
 
